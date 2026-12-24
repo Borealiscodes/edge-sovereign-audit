@@ -120,11 +120,13 @@ The text below maps one-to-one onto every required field on the **Human Rights F
 
 * **Project Links *:**  
   ```text
-  https://github.com
-  https://github.com
-  https://github.com
-  https://github.com
-  https://github.com
+  https://github.com/Borealiscodes/Sun-Abacus-Sea
+  https://github.com/Borealiscodes/witness-sanitization-gate
+  https://github.com/Borealiscodes/ndh-mimeograph-engine
+  https://github.com/Borealiscodes/Trauma-Informed-Systems-Design/tree/main/Sensory
+  https://github.com/Borealiscodes/jurisdiction-law-atlas
+  https://github.com/Borealiscodes/Corporate-Control
+  https://github.com/Borealiscodes/federated-foi-nexus
   ```
 
 * **Is the project Free and Open Source? *:**  
@@ -161,7 +163,7 @@ The text below maps one-to-one onto every required field on the **Human Rights F
   `No. This project has received zero prior funding from HRF or any other institutional, government, or private donor.`
 
 * **Applicant's personal social media handles? *:**  
-  `https://github.com (ORCID: https://orcid.org)`
+  `https://github.com/Borealiscodes (ORCID: https://orcid.org/0009-0004-7968-5707)`
 
 * **What is your project's location? *:**  
   `Dublin, Ireland`
@@ -173,7 +175,7 @@ The text below maps one-to-one onto every required field on the **Human Rights F
   > Due to ongoing cross-border retaliation, forced estrangement, and institutional shunning documented in my public witness archives, I am applying as an independent solo researcher without institutional co-signers. Full technical verification of all code, CI test runs, and mathematical invariants is publicly auditable directly through the linked GitHub repositories and Zenodo DOI deposits (`ORCID: 0009-0004-7968-5707`).
 
 * **Other Information *:**  
-  > **Disbursement & Accessibility Notice:** Because state withholding of my UK passport and unresolved financial-ombudsman disputes (`FSPO`) have left me unbanked without access to traditional wire transfers, if awarded a grant I kindly request disbursement via an accessible, non-bank mechanism (such as Bitcoin/eCash, physical prepaid/retail voucher equivalents, or direct hardware procurement) consistent with HRF’s *Financial Freedom* mission. Furthermore, due to documented disability accommodations (`UNCRPD Article 13`) and trauma from coercive web portals, please send any follow-up questions or clarifications directly via email to `Dauntless.peace@proton.me`. Finally, as noted in `edge-sovereign-audit` (`RFC-013`), I submit this third application in good faith as both a concrete open-source engineering proposal and a constructive test of inclusive support for unbanked, neurodivergent defenders facing repression in nominal democracies.
+  > **Disbursement & Accessibility Notice:** Because state withholding of my UK passport and unresolved financial-ombudsman disputes (`FSPO`) have left me unbanked without access to traditional wire transfers, if awarded a grant I kindly request disbursement via an accessible, non-bank mechanism (such as Bitcoin/eCash, physical prepaid/retail voucher equivalents, or direct hardware procurement) consistent with HRF’s *Financial Freedom* mission. Furthermore, due to documented disability accommodations (`UNCRPD Article 13`) and trauma from coercive web portals, please send any follow-up questions or clarifications directly via email to `Borealis.Serenity.Hedling@hotmail.com `. Finally, as noted in `edge-sovereign-audit` (`RFC-013`), I submit this third application in good faith as both a concrete open-source engineering proposal and a constructive test of inclusive support for unbanked, neurodivergent defenders facing repression in nominal democracies.
 
 ---
 
